@@ -56,6 +56,11 @@ const GAMES = [
     html: "/workspace/ferme/dist-offline/ferme-offline.html", icons: "/workspace/ferme/public",
     theme: "#1f3a1a", desc: "De la fermette à l'empire agricole : cultures, élevage, transformation, marques et fermes partout dans le monde.",
   },
+  {
+    dir: "empire-ombre", name: "Empire de l'Ombre", short: "Empire", version: "1.0",
+    html: "/workspace/empire-ombre/dist-offline/empire-ombre-offline.html", icons: "/workspace/empire-ombre-icons",
+    theme: "#0f1115", desc: "Tycoon criminel réaliste : du petit gang au cartel international, de Montréal à Medellín.",
+  },
 ];
 const ICONS = ["icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "favicon.svg"];
 
