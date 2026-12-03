@@ -1,5 +1,5 @@
-/* Service worker Nordic Resources v15.4 — jeu hors ligne. */
-const CACHE = "hss-nordic-52cee5ed7c";
+/* Service worker Nordic Resources v15.5 — jeu hors ligne. */
+const CACHE = "hss-nordic-a74d211c23";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./favicon.svg"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
