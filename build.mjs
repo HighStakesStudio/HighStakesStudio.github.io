@@ -42,8 +42,8 @@ const GAMES = [
     theme: "#121315", desc: "De la petite usine de Drummondville à la multinationale : lignes, marques maison, logistique, rachats de rivaux.",
   },
   {
-    dir: "nordic", name: "Nordic Resources", short: "Nordic", version: "17.0",
-    html: "/workspace/nordic-resources-v17.0-c6069d7.html", icons: "/workspace/nordic/public",
+    dir: "nordic", name: "Nordic Resources", short: "Nordic", version: "17.1",
+    html: "/workspace/nordic-resources-v17.1-550fc8f.html", icons: "/workspace/nordic/public",
     theme: "#14140f", desc: "Société minière et pétrolière : du capital de départ au premier cash-flow libre.",
   },
   {
