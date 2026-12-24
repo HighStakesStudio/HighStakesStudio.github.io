@@ -1,4 +1,4 @@
-/* Service worker Tarifs! v3.2.0 — jeu hors ligne. */
+/* Service worker Tarifs! v3.3.0 — jeu hors ligne. */
 const CACHE = "hss-tarifs-8cc2472005";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./favicon.svg"];
 self.addEventListener("install", (e) => {
