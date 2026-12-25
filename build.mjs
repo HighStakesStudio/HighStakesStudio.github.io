@@ -17,8 +17,8 @@ const GAMES = [
     theme: "#0f2340", desc: "Bâtissez un conglomérat québécois : commerce, restauration, hôtellerie, industrie, médias et finance.",
   },
   {
-    dir: "tarifs", name: "Tarifs!", short: "Tarifs!", version: "3.5.0",
-    html: "/workspace/tarifs-v3.5.0-dd6eced.html", icons: "/workspace/tarifs/public",
+    dir: "tarifs", name: "Tarifs!", short: "Tarifs!", version: "3.6.0",
+    html: "/workspace/tarifs-v3.6.0-6ea7608.html", icons: "/workspace/tarifs/public",
     theme: "#0e1317", desc: "Premier ministre du Canada face aux tarifs du président Grant.",
   },
   {

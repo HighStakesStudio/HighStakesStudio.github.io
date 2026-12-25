@@ -1,5 +1,5 @@
-/* Service worker Tarifs! v3.5.0 — jeu hors ligne. */
-const CACHE = "hss-tarifs-f04ca7d130";
+/* Service worker Tarifs! v3.6.0 — jeu hors ligne. */
+const CACHE = "hss-tarifs-e46f0673f2";
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./favicon.svg"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
