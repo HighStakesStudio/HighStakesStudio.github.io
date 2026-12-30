@@ -61,6 +61,11 @@ const GAMES = [
     html: "/workspace/empire-ombre/dist-offline/empire-ombre-offline.html", icons: "/workspace/empire-ombre-icons",
     theme: "#0f1115", desc: "Tycoon criminel réaliste : du petit gang au cartel international, de Montréal à Medellín.",
   },
+  {
+    dir: "vie", name: "Une vie à bâtir", short: "Une vie", version: "0.1",
+    html: "/workspace/une-vie-a-batir-v0.1-61ef940.html", icons: "/workspace/vie/public",
+    theme: "#F6F1E8", desc: "De 17 à 30 ans : trouve un emploi, étudie, fonde ton entreprise et bâtis ta vie dans l’une des trois villes de Norvalie.",
+  },
 ];
 const ICONS = ["icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "favicon.svg"];
 
@@ -156,4 +161,5 @@ copyFileSync("/workspace/hockey/public/icon-512.png", join(here, "assets/hockey.
 copyFileSync("/workspace/manufacture/public/icon-512.png", join(here, "assets/manufacture.png"));
 copyFileSync("/workspace/canada-destiny/public/icon-512.png", join(here, "assets/canada-destiny.png"));
 copyFileSync("/workspace/fix/public/icon-512.png", join(here, "assets/fix.png"));
+copyFileSync("/workspace/vie/public/icon-512.png", join(here, "assets/vie.png"));
 writeFileSync(join(here, ".nojekyll"), "");
