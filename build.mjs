@@ -62,8 +62,8 @@ const GAMES = [
     theme: "#0f1115", desc: "Tycoon criminel réaliste : du petit gang au cartel international, de Montréal à Medellín.",
   },
   {
-    dir: "vie", name: "Une vie à bâtir", short: "Une vie", version: "0.2",
-    html: "/workspace/une-vie-a-batir-v0.2-ccfcd88.html", icons: "/workspace/vie/public",
+    dir: "vie", name: "Une vie à bâtir", short: "Une vie", version: "0.2.1",
+    html: "/workspace/une-vie-a-batir-v0.2.1-5f2a6da.html", icons: "/workspace/vie/public",
     theme: "#F6F1E8", desc: "De 17 à 30 ans : trouve un emploi, étudie, fonde ton entreprise et bâtis ta vie dans l’une des trois villes de Norvalie.",
   },
 ];
