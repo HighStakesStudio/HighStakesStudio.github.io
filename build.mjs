@@ -66,6 +66,11 @@ const GAMES = [
     html: "/workspace/une-vie-a-batir-v0.2.1-5f2a6da.html", icons: "/workspace/vie/public",
     theme: "#F6F1E8", desc: "De 17 à 30 ans : trouve un emploi, étudie, fonde ton entreprise et bâtis ta vie dans l’une des trois villes de Norvalie.",
   },
+  {
+    dir: "slots", name: "Jackpot Palace", short: "Jackpot", version: "0.1",
+    html: "/workspace/jackpot-palace-v0.1-c3f4136.html", icons: "/workspace/slots-icons",
+    theme: "#160B2E", desc: "Casino de machines à sous en jetons fictifs : six machines, cascades, tours gratuits, bonus et jackpot. Aucun argent réel.",
+  },
 ];
 const ICONS = ["icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "favicon.svg"];
 
@@ -162,4 +167,5 @@ copyFileSync("/workspace/manufacture/public/icon-512.png", join(here, "assets/ma
 copyFileSync("/workspace/canada-destiny/public/icon-512.png", join(here, "assets/canada-destiny.png"));
 copyFileSync("/workspace/fix/public/icon-512.png", join(here, "assets/fix.png"));
 copyFileSync("/workspace/vie/public/icon-512.png", join(here, "assets/vie.png"));
+copyFileSync("/workspace/slots-icons/icon-512.png", join(here, "assets/slots.png"));
 writeFileSync(join(here, ".nojekyll"), "");
