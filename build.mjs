@@ -67,8 +67,8 @@ const GAMES = [
     theme: "#F6F1E8", desc: "De 17 à 30 ans : trouve un emploi, étudie, fonde ton entreprise et bâtis ta vie dans l’une des trois villes de Norvalie.",
   },
   {
-    dir: "slots", name: "Jackpot Palace", short: "Jackpot", version: "0.1",
-    html: "/workspace/jackpot-palace-v0.1-c3f4136.html", icons: "/workspace/slots-icons",
+    dir: "slots", name: "Jackpot Palace", short: "Jackpot", version: "0.2",
+    html: "/workspace/jackpot-palace-v0.2-321698e.html", icons: "/workspace/slots-icons",
     theme: "#160B2E", desc: "Casino de machines à sous en jetons fictifs : six machines, cascades, tours gratuits, bonus et jackpot. Aucun argent réel.",
   },
 ];
